@@ -48,7 +48,7 @@ The game combines path-based enemy movement, tower targeting, projectile mechani
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/rinavlabs/tower-defense.git
+   git clone https://github.com/rinavlabs/clone-wars-defense.git
    ```
 2. Navigate to the project directory:
    ```bash
