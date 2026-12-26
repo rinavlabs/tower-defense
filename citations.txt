@@ -1,0 +1,20 @@
+###############################################
+Source: Claude (Anthropic)
+Description: I used Claude to brainstorm the project idea and Star Wars theme to make sure my base idea was useable and feasible. Then I used it to plan the scope of the project and time, debug a few errors/extensions of my code, get helper code (distToSegment, tooClosetoPath, shop click loop, number key selection, and Force Slow logic based on the hit logic), review my code and game balance, improve my prompts to Kiro, and help with understanding the nuances of my code to explain during the project video.
+###############################################
+
+###############################################
+Source: Kiro AI Assistant (Kiro IDE)
+Description: I used Kiro for map selection design/path tips, redesigning the 4 paths and maps, building the core gameplay loop (droid movement, spawning waves, tower placement based on click, and hitting targets), the Jedi Starfighter movement, the extra droid types (specifically with the droideka shielding mechanics), the wave spawning, and the tower upgrade system as an add-on at the end.
+###############################################
+
+###############################################
+Source: CMU Graphics Library and 15-112 Course Notes
+Description: I used CMU graphics for the MVC app structure (onAppStart, onStep onMousePress, onKeyPress, redrawAll) and the design features/drawing functions as we learned in labs (ex: drawRect, drawCircle, drawLine, drawPolygon, drawLabel).
+###############################################
+
+###############################################
+Source: Python Standard Libraries
+Description: I used the random and math libraries, with random used for the starfield (start screen design) and shuffling the waves of droids, and math for the cos/sin used for the Starfighter orbit and atan2 to point the Dreadnought boss in the direction that it is traveling in along the paths.
+###############################################
+
